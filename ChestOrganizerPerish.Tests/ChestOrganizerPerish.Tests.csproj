@@ -33,7 +33,7 @@
       <HintPath>$(VINTAGE_STORY)/Lib/Newtonsoft.Json.dll</HintPath>
       <Private>false</Private>
     </Reference>
-    <ProjectReference Include="../ChestOrganizer/ChestOrganizer.csproj" />
+    <ProjectReference Include="../external/ChestOrganizer/ChestOrganizer/ChestOrganizer.csproj" />
     <ProjectReference Include="../ChestOrganizerPerish/ChestOrganizerPerish.csproj" />
   </ItemGroup>
 

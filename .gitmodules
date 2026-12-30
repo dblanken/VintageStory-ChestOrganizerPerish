@@ -1,0 +1,3 @@
+[submodule "external/ChestOrganizer"]
+	path = external/ChestOrganizer
+	url = https://github.com/dblanken/VintageStory-ChestOrganizer.git

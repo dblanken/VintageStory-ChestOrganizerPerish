@@ -24,6 +24,7 @@
   <Target Name="PackageMod" AfterTargets="Build" Condition="'$(Configuration)' == 'Release'">
     <PropertyGroup>
       <StageDir>$(MSBuildProjectDirectory)/obj/package</StageDir>
+      <ReleaseDir>$(MSBuildProjectDirectory)/../Releases</ReleaseDir>
     </PropertyGroup>
     <ItemGroup>
       <ModAsset Include="assets/**" />
@@ -31,7 +32,8 @@
     <RemoveDir Directories="$(StageDir)" />
     <Copy SourceFiles="$(TargetPath);modinfo.json" DestinationFolder="$(StageDir)" />
     <Copy SourceFiles="@(ModAsset)" DestinationFolder="$(StageDir)/assets/%(RecursiveDir)" />
-    <ZipDirectory SourceDirectory="$(StageDir)" DestinationFile="bin/chestorganizerperish_$(Version).zip" Overwrite="true" />
+    <MakeDir Directories="$(ReleaseDir)" />
+    <ZipDirectory SourceDirectory="$(StageDir)" DestinationFile="$(ReleaseDir)/chestorganizerperish_$(Version).zip" Overwrite="true" />
   </Target>
 
 </Project>
